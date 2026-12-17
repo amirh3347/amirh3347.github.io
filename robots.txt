@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amirh3347.github.io/sitemap.xml
+Sitemap: https://amirh3347.github.io/rtler/sitemap.xml
+Sitemap: https://amirh3347.github.io/backupstic/sitemap.xml
