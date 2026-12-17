@@ -386,6 +386,8 @@ html.is-booting body { overflow: hidden; }
 .project h3 sup { color: var(--lime); font-size: 13px; vertical-align: top; }
 .project > p, .project__content p { position: relative; z-index: 1; margin: 0; color: var(--muted); line-height: 1.9; }
 .project--featured { min-height: 430px; padding: 34px; }
+.project.project--wide { grid-column: 1 / -1; min-height: 0; }
+.project__links { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 8px 32px; }
 .project__content { flex: 1; display: grid; grid-template-columns: .8fr 1.2fr; gap: 70px; align-items: center; }
 .project__visual { position: relative; height: 230px; overflow: hidden; border: 1px solid var(--line); border-radius: 14px; background: #0a0e0c; }
 .map-grid { position: absolute; inset: 0; opacity: .45; background-image: linear-gradient(rgba(185,255,102,.1) 1px, transparent 1px), linear-gradient(90deg, rgba(185,255,102,.1) 1px, transparent 1px); background-size: 30px 30px; transform: perspective(300px) rotateX(25deg) scale(1.2); }

@@ -140,6 +140,7 @@ const persianCopy = {
   projectGeoportal: 'نسل جدید سامانه شهروندی ژئوپورتال برای دسترسی ساده‌تر شهروندان به سرویس‌ها و داده‌های شهری.',
   projectAccident: 'سامانه یکپارچه‌سازی و تحلیل داده‌های تصادفات برای پایش و تصمیم‌گیری در مرکز کنترل ترافیک شهرداری.',
   projectTileProxy: 'پروکسی سرور پرسرعت تایل نقشه با Go، احراز هویت JWT و کش Redis برای کاهش بار سرویس‌های اصلی.',
+  projectRtler: 'ابزار متن‌باز برای راست‌چین کردن و نمایش درست متن فارسی به‌هم‌ریخته در Claude Code و ChatGPT و ترمینال، با پشتیبانی کامل از Markdown.',
   stackTitle: 'ابزار درست برای<br><em>مسئله درست.</em>',
   stackIntro: 'تکنولوژی فقط یک ابزار است؛ انتخاب معماری مناسب و اجرای دقیق آن چیزی‌ست که محصول را ماندگار می‌کند.',
   contactTitle: 'یک مسئله سخت دارید؟<br><em>بیایید حلش کنیم.</em>',
@@ -152,7 +153,8 @@ const persianLabels = {
   brandLabel: 'صفحه اصلی امیرحسین شاهدی',
   terminalLabel: 'ترمینال تعاملی معرفی امیرحسین',
   geonetLinkLabel: 'مشاهده پروژه GeoNet',
-  geoportalLinkLabel: 'مشاهده پروژه ژئوپورتال مشهد'
+  geoportalLinkLabel: 'مشاهده پروژه ژئوپورتال مشهد',
+  rtlerLinkLabel: 'مشاهده rtler در گیت‌هاب'
 };
 
 const localeDescriptions = {
